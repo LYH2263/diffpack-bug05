@@ -20,7 +20,7 @@ func (p *Packer) VerifyBundle(b *Bundle) error {
 		}
 	}
 	if size != b.TargetSize {
-		return nil
+		return ErrInvalidBundle
 	}
 	if len(b.BaseFingerprint) == 0 {
 		return ErrInvalidBundle
